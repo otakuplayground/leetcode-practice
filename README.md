@@ -33,6 +33,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/otakuplayground/leetcode-practice/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/otakuplayground/leetcode-practice/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/otakuplayground/leetcode-practice/tree/main/0018-4sum/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -41,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0012-integer-to-roman](https://github.com/otakuplayground/leetcode-practice/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/otakuplayground/leetcode-practice/tree/main/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/otakuplayground/leetcode-practice/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -53,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0014-longest-common-prefix](https://github.com/otakuplayground/leetcode-practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/otakuplayground/leetcode-practice/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0022-generate-parentheses/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -123,4 +126,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/otakuplayground/leetcode-practice/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/otakuplayground/leetcode-practice/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/otakuplayground/leetcode-practice/tree/main/0018-4sum/) | Medium |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2301-match-substring-after-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 <!---LeetCode Topics End-->
