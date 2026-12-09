@@ -33,6 +33,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/otakuplayground/leetcode-practice/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/otakuplayground/leetcode-practice/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/otakuplayground/leetcode-practice/tree/main/0018-4sum/) | Medium |
+| [1929-concatenation-of-array](https://github.com/otakuplayground/leetcode-practice/tree/main/1929-concatenation-of-array/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -132,4 +133,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2301-match-substring-after-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1929-concatenation-of-array](https://github.com/otakuplayground/leetcode-practice/tree/main/1929-concatenation-of-array/) | Easy |
 <!---LeetCode Topics End-->
