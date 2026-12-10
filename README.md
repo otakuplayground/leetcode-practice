@@ -57,6 +57,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0013-roman-to-integer](https://github.com/otakuplayground/leetcode-practice/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/otakuplayground/leetcode-practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/otakuplayground/leetcode-practice/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0020-valid-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0022-generate-parentheses/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Dynamic Programming
@@ -73,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0022-generate-parentheses/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -140,4 +142,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1929-concatenation-of-array](https://github.com/otakuplayground/leetcode-practice/tree/main/1929-concatenation-of-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/otakuplayground/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
