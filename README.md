@@ -34,6 +34,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0016-3sum-closest](https://github.com/otakuplayground/leetcode-practice/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/otakuplayground/leetcode-practice/tree/main/0018-4sum/) | Medium |
 | [1929-concatenation-of-array](https://github.com/otakuplayground/leetcode-practice/tree/main/1929-concatenation-of-array/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/otakuplayground/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -43,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0012-integer-to-roman](https://github.com/otakuplayground/leetcode-practice/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/otakuplayground/leetcode-practice/tree/main/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/otakuplayground/leetcode-practice/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/otakuplayground/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## String
 | Problem Name | Difficulty |
@@ -137,4 +139,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1929-concatenation-of-array](https://github.com/otakuplayground/leetcode-practice/tree/main/1929-concatenation-of-array/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/otakuplayground/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 <!---LeetCode Topics End-->
