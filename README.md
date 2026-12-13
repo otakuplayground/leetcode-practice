@@ -59,6 +59,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0017-letter-combinations-of-a-phone-number](https://github.com/otakuplayground/leetcode-practice/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0022-generate-parentheses/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/otakuplayground/leetcode-practice/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
