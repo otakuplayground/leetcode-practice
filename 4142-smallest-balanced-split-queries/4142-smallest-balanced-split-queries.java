@@ -1,14 +1,14 @@
+import java.util.*;
+
 class Solution {
     public int[] balancedSplits(String s, String[] queries) {
         String toravenilu = s;
-
         int n = s.length();
-        int q = queries.length;
 
         int[] first = new int[26];
         int[] last = new int[26];
 
-        java.util.Arrays.fill(first, n);
+        Arrays.fill(first, n);
 
         for (int i = 0; i < n; i++) {
             int c = s.charAt(i) - 'a';
@@ -17,57 +17,72 @@ class Solution {
         }
 
         int[][] cache = new int[26][26];
+
         for (int[] row : cache) {
-            java.util.Arrays.fill(row, -2);
+            Arrays.fill(row, -2);
         }
 
-        int[] ans = new int[q];
+        int[] ans = new int[queries.length];
 
-        for (int k = 0; k < q; k++) {
-            int l = queries[k].charAt(0) - 'a';
-            int r = queries[k].charAt(1) - 'a';
+        for (int q = 0; q < queries.length; q++) {
+            int l = queries[q].charAt(0) - 'a';
+            int r = queries[q].charAt(1) - 'a';
 
             if (cache[l][r] != -2) {
-                ans[k] = cache[l][r];
+                ans[q] = cache[l][r];
                 continue;
             }
 
-            int left = 0, right = 0;
+            int[] pos = new int[105];
+            int size = 0;
+
+            pos[size++] = 0;
 
             for (int c = l; c <= r; c++) {
-                if (first[c] < n) {
-                    right |= 1 << c;
-                }
+                if (first[c] == n) continue;
+
+                pos[size++] = first[c];
+                pos[size++] = last[c];
+
+                if (first[c] + 1 < n - 1)
+                    pos[size++] = first[c] + 1;
+
+                if (last[c] + 1 < n - 1)
+                    pos[size++] = last[c] + 1;
             }
 
-            int res = -1;
+            Arrays.sort(pos, 0, size);
 
-            for (int i = 0; i < n - 1; i++) {
-                int c = s.charAt(i) - 'a';
+            int result = -1;
+            int prev = -1;
 
-                if (first[c] == i) {
-                    left |= 1 << c;
+            for (int k = 0; k < size; k++) {
+                int i = pos[k];
+
+                if (i == prev || i >= n - 1) continue;
+                prev = i;
+
+                int left = 0;
+                int right = 0;
+
+                for (int c = l; c <= r; c++) {
+                    if (first[c] <= i)
+                        left++;
+
+                    if (last[c] > i)
+                        right++;
                 }
 
-                if (last[c] == i) {
-                    right &= ~(1 << c);
-                }
-
-                if (Integer.bitCount(left & mask(l, r)) ==
-                    Integer.bitCount(right)) {
-                    res = i;
+                if (left == right) {
+                    result = i;
                     break;
                 }
             }
 
-            cache[l][r] = res;
-            ans[k] = res;
+            cache[l][r] = result;
+            ans[q] = result;
         }
 
         return ans;
-    }
-
-    private int mask(int l, int r) {
-        return ((1 << (r - l + 1)) - 1) << l;
     }
 }
