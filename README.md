@@ -68,6 +68,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0022-generate-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0022-generate-parentheses/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/otakuplayground/leetcode-practice/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/otakuplayground/leetcode-practice/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
+| [0032-longest-valid-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [1844-replace-all-digits-with-characters](https://github.com/otakuplayground/leetcode-practice/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3983-subsequence-after-one-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/3983-subsequence-after-one-replacement/) | Medium |
@@ -77,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0005-longest-palindromic-substring](https://github.com/otakuplayground/leetcode-practice/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/otakuplayground/leetcode-practice/tree/main/0010-regular-expression-matching/) | Hard |
 | [0022-generate-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0022-generate-parentheses/) | Medium |
+| [0032-longest-valid-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/otakuplayground/leetcode-practice/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -88,6 +90,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0022-generate-parentheses/) | Medium |
+| [0032-longest-valid-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0032-longest-valid-parentheses/) | Hard |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -174,6 +177,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0020-valid-parentheses/) | Easy |
+| [0032-longest-valid-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0032-longest-valid-parentheses/) | Hard |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
