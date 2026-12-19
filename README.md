@@ -41,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0033-search-in-rotated-sorted-array](https://github.com/otakuplayground/leetcode-practice/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/otakuplayground/leetcode-practice/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [1929-concatenation-of-array](https://github.com/otakuplayground/leetcode-practice/tree/main/1929-concatenation-of-array/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/otakuplayground/leetcode-practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/otakuplayground/leetcode-practice/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/otakuplayground/leetcode-practice/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/otakuplayground/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -76,6 +77,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0030-substring-with-concatenation-of-all-words](https://github.com/otakuplayground/leetcode-practice/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0032-longest-valid-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [1844-replace-all-digits-with-characters](https://github.com/otakuplayground/leetcode-practice/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/otakuplayground/leetcode-practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3983-subsequence-after-one-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Dynamic Programming
@@ -154,6 +156,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0027-remove-element](https://github.com/otakuplayground/leetcode-practice/tree/main/0027-remove-element/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/otakuplayground/leetcode-practice/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0031-next-permutation](https://github.com/otakuplayground/leetcode-practice/tree/main/0031-next-permutation/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/otakuplayground/leetcode-practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Manacher
 | Problem Name | Difficulty |
