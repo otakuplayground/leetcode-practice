@@ -40,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0031-next-permutation](https://github.com/otakuplayground/leetcode-practice/tree/main/0031-next-permutation/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/otakuplayground/leetcode-practice/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/otakuplayground/leetcode-practice/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0055-jump-game](https://github.com/otakuplayground/leetcode-practice/tree/main/0055-jump-game/) | Medium |
 | [1929-concatenation-of-array](https://github.com/otakuplayground/leetcode-practice/tree/main/1929-concatenation-of-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/otakuplayground/leetcode-practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/otakuplayground/leetcode-practice/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -92,6 +93,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0010-regular-expression-matching](https://github.com/otakuplayground/leetcode-practice/tree/main/0010-regular-expression-matching/) | Hard |
 | [0022-generate-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/otakuplayground/leetcode-practice/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0055-jump-game](https://github.com/otakuplayground/leetcode-practice/tree/main/0055-jump-game/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/otakuplayground/leetcode-practice/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/otakuplayground/leetcode-practice/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/otakuplayground/leetcode-practice/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
@@ -172,6 +174,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/otakuplayground/leetcode-practice/tree/main/0011-container-with-most-water/) | Medium |
+| [0055-jump-game](https://github.com/otakuplayground/leetcode-practice/tree/main/0055-jump-game/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/otakuplayground/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
