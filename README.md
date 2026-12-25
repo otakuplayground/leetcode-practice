@@ -128,6 +128,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0013-roman-to-integer](https://github.com/otakuplayground/leetcode-practice/tree/main/0013-roman-to-integer/) | Easy |
 | [0029-divide-two-integers](https://github.com/otakuplayground/leetcode-practice/tree/main/0029-divide-two-integers/) | Medium |
 | [0319-bulb-switcher](https://github.com/otakuplayground/leetcode-practice/tree/main/0319-bulb-switcher/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/otakuplayground/leetcode-practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -212,10 +213,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/otakuplayground/leetcode-practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/otakuplayground/leetcode-practice/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/otakuplayground/leetcode-practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/otakuplayground/leetcode-practice/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -245,6 +248,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/otakuplayground/leetcode-practice/tree/main/0029-divide-two-integers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/otakuplayground/leetcode-practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
