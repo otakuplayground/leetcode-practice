@@ -87,6 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2262-total-appeal-of-a-string](https://github.com/otakuplayground/leetcode-practice/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/otakuplayground/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/otakuplayground/leetcode-practice/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/otakuplayground/leetcode-practice/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -131,6 +132,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0029-divide-two-integers](https://github.com/otakuplayground/leetcode-practice/tree/main/0029-divide-two-integers/) | Medium |
 | [0319-bulb-switcher](https://github.com/otakuplayground/leetcode-practice/tree/main/0319-bulb-switcher/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/otakuplayground/leetcode-practice/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/otakuplayground/leetcode-practice/tree/main/3894-traffic-signal-color/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -203,6 +205,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1929-concatenation-of-array](https://github.com/otakuplayground/leetcode-practice/tree/main/1929-concatenation-of-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/otakuplayground/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/otakuplayground/leetcode-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/otakuplayground/leetcode-practice/tree/main/3894-traffic-signal-color/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
