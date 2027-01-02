@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0036-valid-sudoku](https://github.com/otakuplayground/leetcode-practice/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/otakuplayground/leetcode-practice/tree/main/0037-sudoku-solver/) | Hard |
 | [0055-jump-game](https://github.com/otakuplayground/leetcode-practice/tree/main/0055-jump-game/) | Medium |
+| [1470-shuffle-the-array](https://github.com/otakuplayground/leetcode-practice/tree/main/1470-shuffle-the-array/) | Easy |
 | [1929-concatenation-of-array](https://github.com/otakuplayground/leetcode-practice/tree/main/1929-concatenation-of-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/otakuplayground/leetcode-practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/otakuplayground/leetcode-practice/tree/main/1992-find-all-groups-of-farmland/) | Medium |
