@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0036-valid-sudoku](https://github.com/otakuplayground/leetcode-practice/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/otakuplayground/leetcode-practice/tree/main/0037-sudoku-solver/) | Hard |
 | [0055-jump-game](https://github.com/otakuplayground/leetcode-practice/tree/main/0055-jump-game/) | Medium |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/otakuplayground/leetcode-practice/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/otakuplayground/leetcode-practice/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0645-set-mismatch](https://github.com/otakuplayground/leetcode-practice/tree/main/0645-set-mismatch/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/otakuplayground/leetcode-practice/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
@@ -71,6 +72,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0030-substring-with-concatenation-of-all-words](https://github.com/otakuplayground/leetcode-practice/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0036-valid-sudoku](https://github.com/otakuplayground/leetcode-practice/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/otakuplayground/leetcode-practice/tree/main/0037-sudoku-solver/) | Hard |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/otakuplayground/leetcode-practice/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0645-set-mismatch](https://github.com/otakuplayground/leetcode-practice/tree/main/0645-set-mismatch/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/otakuplayground/leetcode-practice/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/otakuplayground/leetcode-practice/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
